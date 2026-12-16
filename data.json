@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797440189917,
+  "lastUpdated": 1797442939759,
   "players": [
     {
       "id": 39984287,
@@ -23814,7 +23814,7 @@
     }
   ],
   "proMeta": {
-    "timestamp": 1797440225396,
+    "timestamp": 1797442978032,
     "heroes": [
       {
         "hero_id": 155,
@@ -24018,7 +24018,7 @@
     "players": {}
   },
   "fetchInfo": {
-    "runtimeMs": 35481,
+    "runtimeMs": 38276,
     "apiCalls": 29,
     "status": "complete"
   }
